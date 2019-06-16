@@ -1,6 +1,6 @@
 Welcome to the protobuf-highlight-jetbrains-plugin wiki!
 
-A code highlighter for protobuf
+A code highlighter for protobuf usage (inside intellij)
 
 # Screenshot
 
