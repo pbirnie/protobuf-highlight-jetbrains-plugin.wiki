@@ -1,5 +1,7 @@
 Welcome to the protobuf-highlight-jetbrains-plugin wiki!
 
+A code highlighter for protobuf
+
 # Screenshot
 
 Any code that references the classes generated is highlighted in a different color
