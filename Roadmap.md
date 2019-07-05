@@ -1,1 +1,1 @@
-list of features to add
+see https://github.com/pbirnie/protobuf-highlight-jetbrains-plugin#highlight-code-using-protobuf-java-classes-for-jetbrains-ides
